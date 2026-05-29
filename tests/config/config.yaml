@@ -1,0 +1,27 @@
+env: dev
+
+base_urls:
+  dev: https://dev.open.lizhiweike.com
+  prod: https://open.lizhiweike.com
+
+timeout: 30
+
+auth:
+  client_id: weike-html5-dbg
+  redirect_uri: https://dbg.lizhiweike.com/console3/1114798831/operation?fr=classroom-eico-1
+
+test_cases:
+  authorize:
+    endpoint: /oauth2/authorize
+    method: GET
+    params:
+      forcePopup: false
+      client_id: weike-html5-dbg
+      response_type: w_code
+      redirect_uri: https://dbg.lizhiweike.com/console3/1114798831/operation?fr=classroom-eico-1
+
+qhub:
+  enabled: true
+  api_url: https://qhub.example.com/api/v1
+  project_id: your-project-id
+  token: your-qhub-token
